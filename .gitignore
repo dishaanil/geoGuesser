@@ -1,0 +1,27 @@
+# Dataset
+kaggle_dataset/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.venv/
+env/
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Model outputs
+*.pt
+*.pth
+*.ckpt
+*.pkl
+runs/
+outputs/
+checkpoints/
+logs/
+
+*.zip
